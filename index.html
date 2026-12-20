@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1f5641">
+<meta property="og:title" content="Reddy Moments · Reddy Flowers">
+<meta property="og:description" content="سجّل مناسباتك، وإحنا منذكّرك فيها 🌷">
+<title>Reddy Moments</title>
+<meta name="description" content="Reddy Moments: سجّل مناسباتك مع Reddy Flowers، وإحنا منذكّرك فيها ومنقترح عليك باقات تناسب ذوقك.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f8f2,#0f1a15);--card:light-dark(#fff,#172520);--ink:light-dark(#18251f,#e8f1ea);--mute:light-dark(#5b6b62,#a6b8ad);--green:#1f5641;--green2:light-dark(#285f49,#2f7a5c);--rose:#c2577a;--pink:light-dark(#f6dbe3,#3a2430);--line:light-dark(#dbe6dc,#2b3d35);--field:light-dark(#f8faf6,#13201b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Tajawal,system-ui,sans-serif;overflow-x:clip}
+[lang=en] body,html[lang=en]{font-family:Tajawal,system-ui,sans-serif}
+html{background:var(--green)}
+header{background:var(--green);color:#fff;padding:calc(22px + env(safe-area-inset-top)) 16px 70px;position:relative;overflow:hidden}
+.top{max-width:620px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font:22px/1 "DM Serif Display",serif;letter-spacing:.2px}
+.lang{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:8px 16px;font:500 15px Tajawal;min-height:40px;cursor:pointer}
+.hero{max-width:620px;margin:26px auto 0;position:relative;z-index:1}
+h1{font:400 clamp(38px,9vw,52px)/1.05 "DM Serif Display",serif;margin:0 0 10px}
+.hero p{margin:0;max-width:30em;color:#d8eadf;font-size:17px}
+.perks{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;padding:0;list-style:none}
+.gift{display:inline-block;margin:14px 0 0;background:#f4bbc9;color:#5a1830;border-radius:14px;padding:8px 14px;font-weight:700}
+.perks li{background:rgba(255,255,255,.12);border-radius:999px;padding:5px 12px;font-size:14px}
+header svg.deco{position:absolute;inset-inline-end:-30px;bottom:-10px;width:260px;opacity:.9}
+@media(max-width:700px){header svg.deco{width:170px;opacity:.3;bottom:auto;top:60px}}
+main{max-width:620px;margin:-48px auto 40px;padding:0 12px;position:relative;z-index:2}
+.card{background:var(--card);border-radius:22px;padding:22px 18px;box-shadow:0 10px 30px rgba(20,50,35,.12);border:1px solid var(--line)}
+.steps{display:flex;gap:6px;margin-bottom:18px}
+.steps span{flex:1;height:6px;border-radius:9px;background:var(--line)}
+.steps span.on{background:var(--rose)}
+.kicker{color:var(--rose);font-weight:700;font-size:14px;margin:0}
+h2{font-size:24px;line-height:1.2;margin:2px 0 4px}
+.hint{color:var(--mute);margin:0 0 16px;font-size:15px}
+label{display:block;font-weight:500;margin:12px 0 5px}
+input,select{width:100%;font:16px Tajawal,system-ui;color:var(--ink);background:var(--field);border:1px solid var(--line);border-radius:12px;padding:11px 12px;min-height:46px}
+input:focus,select:focus,button:focus-visible{outline:3px solid color-mix(in srgb,var(--rose) 55%,transparent);outline-offset:2px}
+.occ{border:1px solid var(--line);border-radius:16px;padding:12px;margin-bottom:10px;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1.4fr) auto;gap:8px;align-items:end}
+.occ label{margin-top:0;font-size:14px}
+.del{background:none;border:1px solid var(--line);color:var(--mute);border-radius:12px;min-height:46px;min-width:46px;cursor:pointer;font-size:18px}
+@media(max-width:520px){.occ{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto}.occ .t{grid-column:1/-1}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips label{margin:0;border:1px solid var(--line);border-radius:999px;padding:9px 15px;cursor:pointer;background:var(--field);font-weight:500;min-height:44px;display:flex;align-items:center}
+.chips input:checked+span{color:var(--rose)}
+.chips label:has(input:checked){border-color:var(--rose);background:var(--pink)}
+.chips label:has(input:focus-visible){outline:3px solid color-mix(in srgb,var(--rose) 55%,transparent)}
+.consent{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:10px;cursor:pointer;font-weight:400}
+.consent input{width:22px;height:22px;min-height:0;margin-top:3px;accent-color:var(--green2);flex:none}
+.consent b{display:block}
+.consent small{color:var(--mute);font-size:14px}
+.err{color:#b3261e;font-weight:500;min-height:1.6em;margin:10px 0 0}
+.nav{display:flex;gap:10px;margin-top:18px}
+.nav .primary{flex:1}
+.btn,.add,.sample{position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;border-radius:14px;font:700 16px Tajawal,system-ui;cursor:pointer;min-height:50px;padding:12px 18px}
+.btn.primary{background:var(--green);color:#fff;border:0}
+.btn.primary:hover{background:#285f49}
+.btn.secondary{background:var(--card);color:var(--ink);border:1px solid var(--line);padding-inline:22px}
+.add{width:100%;background:var(--field);border:1px dashed #ceadb5;color:var(--ink)}
+.sample{background:var(--field);border:1px solid var(--line);color:var(--mute);font-size:14px;min-height:44px;padding:8px 14px}
+.vines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.btn>span,.add>span,.sample>span{position:relative;z-index:1;padding:0 6px;border-radius:10px}
+.btn.primary>span{background:var(--green);box-shadow:0 0 8px 4px var(--green)}
+.btn.secondary>span{background:var(--card);box-shadow:0 0 8px 4px var(--card)}
+.add>span,.sample>span{background:var(--field);box-shadow:0 0 8px 4px var(--field)}
+.headrow{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.done{text-align:center;padding:10px 4px}
+.done h2{font-size:28px}
+.sum{text-align:start;background:var(--field);border-radius:16px;padding:14px;margin:16px 0;border:1px solid var(--line)}
+.sum div{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px solid var(--line)}
+.sum div:last-child{border:0}
+.sum span:first-child{color:var(--mute)}
+.note{text-align:center;color:var(--mute);font-size:13px;margin-top:14px}
+footer{text-align:center;color:var(--mute);font-size:14px;padding:0 16px calc(30px + env(safe-area-inset-bottom));background:var(--bg)}
+body{min-height:100vh;min-height:100dvh}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><div class="brand">Reddy Flowers</div><button class="lang" id="lang" type="button">English</button></div>
+  <div class="hero">
+    <h1>Reddy Moments</h1>
+    <p id="lead"></p>
+    <ul class="perks" id="perks"></ul>
+    <p class="gift" id="gift" hidden></p>
+  </div>
+  <svg class="deco" viewBox="0 0 260 200" aria-hidden="true"><g fill="none" stroke="#7fb08a" stroke-width="2.4" stroke-linecap="round"><path d="M250 200C210 150 200 110 150 90S70 60 40 20"/><path d="M180 104c-6-20 2-34 18-44M120 82c10-16 26-22 44-18M80 58c-14-8-20-22-16-38"/></g><g fill="#5f9b6b"><ellipse cx="200" cy="140" rx="16" ry="7" transform="rotate(-40 200 140)"/><ellipse cx="140" cy="100" rx="15" ry="6" transform="rotate(30 140 100)"/><ellipse cx="95" cy="70" rx="13" ry="5" transform="rotate(-25 95 70)"/></g><g><circle cx="198" cy="58" r="16" fill="#e995ab"/><circle cx="198" cy="58" r="9" fill="#c2577a"/><circle cx="164" cy="62" r="11" fill="#f4bbc9"/><circle cx="164" cy="62" r="5" fill="#d9829a"/><circle cx="62" cy="18" r="13" fill="#e995ab"/><circle cx="62" cy="18" r="6" fill="#c2577a"/></g></svg>
+</header>
+<main><section class="card" id="app" aria-live="polite"></section></main>
+<footer id="foot"></footer>
+
+<script>
+{
+const API='https://script.google.com/macros/s/AKfycbw_EQLV0b_P4v_ywYLkZ2AAKPDXRIZT7PTrwItk0PIWARZm1su6-jnsYVzDRQCN9GMP/exec';
+const REF=(new URLSearchParams(location.search).get('ref')||'').replace(/[^A-Za-z0-9_-]/g,'').slice(0,30);
+let GIFT={ar:'خصم 15% على أول طلب',en:'15% off your first order'};
+fetch(API+'?api=gift').then(r=>r.json()).then(d=>{if(d&&d.gift){GIFT=d.gift;if(S)render()}}).catch(()=>{});
+const L={
+ ar:{dir:'rtl',other:'English',lead:'لأن أجمل المناسبات تستحق أن نتذكرها. سجّل مناسباتك، وإحنا منذكّرك فيها ومنقترح عليك باقات تناسب ذوقك وميزانيتك.',perks:['تذكير بمناسباتك','باقات حسب ذوقك','عروض للمشتركين','خصوصية وإلغاء بأي وقت'],
+  step:'الخطوة',of:'من',s1:'معلوماتك',s1h:'بنستخدمها بس للتواصل معك بخصوص مناسباتك.',name:'الاسم',phone:'رقم الواتساب',
+  s2:'مناسباتك',s2h:'أضف حتى 10 مناسبات. اليوم والشهر بس، بدون سنة.',type:'المناسبة',day:'اليوم',month:'الشهر',add:'إضافة مناسبة أخرى',leadQ:'متى بدك نذكّرك؟',before:d=>d==1?'قبل يوم':`قبل ${d} أيام`,
+  types:{birthday:'عيد ميلادي',partner_birthday:'عيد ميلاد الشريك',loved_one_birthday:'عيد ميلاد شخص عزيز',anniversary:'ذكرى الزواج',other:'مناسبة أخرى'},
+  months:['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'],
+  s3:'ذوقك وموافقتك',s3h:'اختياري، بس بيساعدنا نقترح عليك الأنسب.',budget:'الميزانية المعتادة',budgets:{under120:'أقل من 120 درهم','120to179':'120–179 درهم','180to249':'180–249 درهم','250plus':'250 درهم وأكثر'},
+  flowers:'الورد المفضل',flowerList:{roses:'جوري',mixed:'مشكّل',white:'أبيض',pink:'زهري'},
+  rem:'تذكيرات المناسبات',remS:'رسالة واتساب قبل مناسباتك اللي سجلتها.',off:'العروض والباقات الجديدة',offS:'عروض خاصة للمشتركين، بحد أقصى رسالتين بالشهر.',stop:'بتقدر توقف الرسائل بأي وقت بإرسال «إيقاف».',
+  next:'متابعة',back:'رجوع',confirm:'تأكيد التسجيل',sample:'تعبئة تجريبية',
+  e:{name:'اكتب اسمك.',phone:'اكتب رقم واتساب صحيح، مثل 0501234567.',occ:'اختر تاريخ صحيح لكل مناسبة.',dup:'في مناسبة مكررة.',consent:'اختر نوع رسائل واحد على الأقل.',remOcc:'لاستقبال التذكيرات أضف مناسبة واحدة على الأقل.'},
+  doneT:'أهلاً فيك بعيلة Reddy 🌷',doneP:'تم تسجيلك. رح نتواصل معك قبل مناسباتك على الواتساب.',again:'تسجيل جديد',yes:'نعم',no:'لا',occN:'المناسبات',
+  preview:'معلوماتك خاصة بـ Reddy Flowers وما بنشاركها مع حدا.',saving:'جاري الحفظ…',failed:'صار خطأ بالحفظ، جرّب مرة ثانية.',giftL:'هديتك عند التسجيل',back2:'أهلاً فيك من جديد! حدّثنا معلوماتك.',foot:'Reddy Flowers · مصفح M10'},
+ en:{dir:'ltr',other:'العربية',lead:'Because the best moments deserve remembering. Save your special dates and we will remind you, with bouquets picked for your taste and budget.',perks:['Occasion reminders','Bouquets for your taste','Member offers','Private, cancel anytime'],
+  step:'Step',of:'of',s1:'About you',s1h:'Used only to contact you about your occasions.',name:'Name',phone:'WhatsApp number',
+  s2:'Your occasions',s2h:'Add up to 10 dates. Day and month only, no year.',type:'Occasion',day:'Day',month:'Month',add:'Add another occasion',leadQ:'When should we remind you?',before:d=>d==1?'1 day before':`${d} days before`,
+  types:{birthday:'My birthday',partner_birthday:"Partner's birthday",loved_one_birthday:"Loved one's birthday",anniversary:'Wedding anniversary',other:'Other occasion'},
+  months:['January','February','March','April','May','June','July','August','September','October','November','December'],
+  s3:'Taste and consent',s3h:'Optional, but it helps us suggest the right bouquet.',budget:'Usual budget',budgets:{under120:'Under AED 120','120to179':'AED 120–179','180to249':'AED 180–249','250plus':'AED 250+'},
+  flowers:'Favourite flowers',flowerList:{roses:'Roses',mixed:'Mixed',white:'White',pink:'Pink'},
+  rem:'Occasion reminders',remS:'A WhatsApp message before the dates you saved.',off:'Offers and new bouquets',offS:'Member offers, at most two messages a month.',stop:'Reply STOP anytime to stop messages.',
+  next:'Continue',back:'Back',confirm:'Confirm sign-up',sample:'Fill sample',
+  e:{name:'Enter your name.',phone:'Enter a valid WhatsApp number, e.g. 0501234567.',occ:'Pick a valid date for each occasion.',dup:'One occasion is listed twice.',consent:'Choose at least one type of message.',remOcc:'Add at least one occasion to get reminders.'},
+  doneT:'Welcome to the Reddy family 🌷',doneP:"You're signed up. We'll message you on WhatsApp before your occasions.",again:'New sign-up',yes:'Yes',no:'No',occN:'Occasions',
+  preview:'Your details stay private to Reddy Flowers.',saving:'Saving…',failed:'Something went wrong. Please try again.',giftL:'Your sign-up gift',back2:'Welcome back! Your details are updated.',foot:'Reddy Flowers · Musaffah M10'}};
+
+const blank=()=>({busy:false,returning:false,lang:'ar',step:1,name:'',phone:'',occasions:[{type:'birthday',day:'',month:''}],lead:7,budget:'',flowers:'',reminders:false,offers:false,done:false});
+let S;
+const app=document.getElementById('app'),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const T=()=>L[S.lang];
+const vine='<canvas class="vines" aria-hidden="true"></canvas>';
+const btn=(cls,act,txt,type='button')=>`<button type="${type}" class="${cls}" data-act="${act}">${vine}<span>${esc(txt)}</span></button>`;
+const daysIn=m=>new Date(2024,m,0).getDate();
+
+function chrome(){
+ const t=T();document.documentElement.lang=S.lang;document.documentElement.dir=t.dir;
+ document.getElementById('lang').textContent=t.other;
+ document.getElementById('lead').textContent=t.lead;
+ document.getElementById('perks').innerHTML=t.perks.map(p=>`<li>${esc(p)}</li>`).join('');
+ document.getElementById('foot').textContent=t.foot;
+ const gt=GIFT[S.lang],ge=document.getElementById('gift');ge.hidden=!gt;ge.textContent=gt?'🎁 '+t.giftL+': '+gt:'';
+}
+function render(err=''){
+ chrome();const t=T();
+ if(S.done)return renderDone();
+ const head=`<div class="steps">${[1,2,3].map(i=>`<span class="${i<=S.step?'on':''}"></span>`).join('')}</div>`;
+ let body='';
+ if(S.step==1)body=`<div class="headrow"><div><p class="kicker">${t.step} 1 ${t.of} 3</p><h2>${t.s1}</h2></div></div><p class="hint">${t.s1h}</p>
+  <label for="name">${t.name}</label><input id="name" autocomplete="name" value="${esc(S.name)}">
+  <label for="phone">${t.phone}</label><input id="phone" type="tel" inputmode="tel" dir="ltr" autocomplete="tel" placeholder="05X XXX XXXX" value="${esc(S.phone)}">`;
+ if(S.step==2)body=`<p class="kicker">${t.step} 2 ${t.of} 3</p><h2>${t.s2}</h2><p class="hint">${t.s2h}</p>
+  ${S.occasions.map((o,i)=>`<div class="occ"><div class="t"><label for="ot${i}">${t.type}</label><select id="ot${i}" data-i="${i}" data-k="type">${Object.entries(t.types).map(([k,v])=>`<option value="${k}"${o.type==k?' selected':''}>${esc(v)}</option>`).join('')}</select></div>
+   <div><label for="od${i}">${t.day}</label><select id="od${i}" data-i="${i}" data-k="day"><option value="">–</option>${Array.from({length:31},(_,d)=>`<option${o.day==d+1?' selected':''}>${d+1}</option>`).join('')}</select></div>
+   <div><label for="om${i}">${t.month}</label><select id="om${i}" data-i="${i}" data-k="month"><option value="">–</option>${t.months.map((m,j)=>`<option value="${j+1}"${o.month==j+1?' selected':''}>${esc(m)}</option>`).join('')}</select></div>
+   <button type="button" class="del" data-act="del" data-i="${i}" aria-label="×">×</button></div>`).join('')}
+  ${S.occasions.length<10?btn('add','add','＋ '+t.add):''}
+  <label>${t.leadQ}</label><div class="chips">${[1,3,7,14].map(d=>`<label><input type="radio" name="lead" id="lead${d}" value="${d}"${S.lead==d?' checked':''}><span>${esc(t.before(d))}</span></label>`).join('')}</div>`;
+ if(S.step==3)body=`<p class="kicker">${t.step} 3 ${t.of} 3</p><h2>${t.s3}</h2><p class="hint">${t.s3h}</p>
+  <label>${t.budget}</label><div class="chips">${Object.entries(t.budgets).map(([k,v])=>`<label><input type="radio" name="budget" id="b-${k}" value="${k}"${S.budget==k?' checked':''}><span>${esc(v)}</span></label>`).join('')}</div>
+  <label>${t.flowers}</label><div class="chips">${Object.entries(t.flowerList).map(([k,v])=>`<label><input type="radio" name="flowers" id="f-${k}" value="${k}"${S.flowers==k?' checked':''}><span>${esc(v)}</span></label>`).join('')}</div>
+  <label class="consent"><input type="checkbox" id="reminders"${S.reminders?' checked':''}><span><b>${t.rem}</b><small>${t.remS}</small></span></label>
+  <label class="consent"><input type="checkbox" id="offers"${S.offers?' checked':''}><span><b>${t.off}</b><small>${t.offS}</small></span></label>
+  <p class="hint" style="margin-top:10px">${t.stop}</p>`;
+ const nav=`<div class="nav">${S.step>1?btn('btn secondary','back',t.back):''}${btn('btn primary','next',S.step==3?t.confirm:t.next)}</div>`;
+ app.innerHTML=head+body+`<p class="err" role="alert">${esc(err)}</p>`+nav+`<p class="note">${t.preview}</p>`;
+ initVines();save();
+}
+function renderDone(){
+ const t=T(),occ=S.occasions.filter(o=>o.day&&o.month);
+ const rows=[[t.name,S.name],[t.phone,S.phone],[t.occN,occ.map(o=>`${t.types[o.type]} · ${o.day} ${t.months[o.month-1]}`).join('، ')||'–'],[t.leadQ,t.before(S.lead)],[t.budget,t.budgets[S.budget]||'–'],[t.flowers,t.flowerList[S.flowers]||'–'],[t.rem,S.reminders?t.yes:t.no],[t.off,S.offers?t.yes:t.no]];
+ const gt=GIFT[S.lang];
+ app.innerHTML=`<div class="done"><h2>${t.doneT}</h2><p class="hint">${S.returning?t.back2:t.doneP}</p>${gt?`<p class="gift">🎁 ${esc(gt)}</p>`:''}<div class="sum">${rows.map(([a,b])=>`<div><span>${esc(a)}</span><span>${esc(b)}</span></div>`).join('')}</div>${btn('btn primary','again',t.again)}<p class="note">${t.preview}</p></div>`;
+ initVines();save();
+}
+function read(){
+ const g=id=>document.getElementById(id);
+ if(S.step==1){S.name=g('name').value.trim();S.phone=g('phone').value.trim()}
+ if(S.step==2){const r=app.querySelector('input[name=lead]:checked');if(r)S.lead=+r.value}
+ if(S.step==3){for(const k of['budget','flowers']){const r=app.querySelector(`input[name=${k}]:checked`);S[k]=r?r.value:''}S.reminders=g('reminders').checked;S.offers=g('offers').checked}
+}
+function check(){
+ const e=T().e;
+ if(S.step==1){if(S.name.length<2)return e.name;if(!/^(\+?971|0)?5\d{8}$/.test(S.phone.replace(/[\s-]/g,'')))return e.phone}
+ if(S.step==2){const seen=new Set();for(const o of S.occasions){if(!o.day&&!o.month)continue;if(!o.day||!o.month||o.day>daysIn(o.month))return e.occ;const k=[o.type,o.day,o.month].join();if(seen.has(k))return e.dup;seen.add(k)}}
+ if(S.step==3){if(!S.reminders&&!S.offers)return e.consent;if(S.reminders&&!S.occasions.some(o=>o.day&&o.month))return e.remOcc}
+ return '';
+}
+app.addEventListener('change',ev=>{const el=ev.target;if(el.dataset.k){S.occasions[+el.dataset.i][el.dataset.k]=el.dataset.k=='type'?el.value:(el.value?+el.value:'');save()}else{read();save()}});
+app.addEventListener('input',()=>{read();save()});
+app.addEventListener('click',ev=>{
+ const b=ev.target.closest('[data-act]');if(!b)return;const a=b.dataset.act;
+ if(a=='sample'){Object.assign(S,{name:S.lang=='ar'?'أحمد':'Ahmed',phone:'0501234567',occasions:[{type:'anniversary',day:14,month:2},{type:'partner_birthday',day:3,month:9}],budget:'180to249',flowers:'roses'});return render()}
+ if(a=='add'){read();S.occasions.push({type:'other',day:'',month:''});return render()}
+ if(a=='del'){S.occasions.splice(+b.dataset.i,1);if(!S.occasions.length)S.occasions.push({type:'birthday',day:'',month:''});return render()}
+ if(a=='back'){read();S.step--;return render()}
+ if(a=='next'){read();const err=check();if(err)return render(err);if(S.step<3){S.step++;render();app.scrollIntoView({block:'start'});return}
+  if(S.busy)return;S.busy=true;b.disabled=true;b.querySelector('span').textContent=T().saving;
+  const occasions=S.occasions.filter(o=>o.day&&o.month).map(o=>({type:o.type,day:+o.day,month:+o.month}));
+  fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action:'register',data:{name:S.name,phone:S.phone,lang:S.lang,occasions,lead:S.lead,budget:S.budget,flowers:S.flowers,reminders:S.reminders,offers:S.offers,ref:REF}})})
+   .then(r=>r.json()).then(r=>{S.busy=false;if(!r||!r.ok)throw 0;S.done=true;S.returning=!!r.returning;render()}).catch(()=>{S.busy=false;render(T().failed)});return}
+ if(a=='again'){const lang=S.lang;S=blank();S.lang=lang;render()}
+});
+document.getElementById('lang').addEventListener('click',()=>{if(!S.done)read();S.lang=S.lang=='ar'?'en':'ar';render()});
+
+/* Climbing vines that bloom on each button (canvas, decorative). */
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');let anim=0,ro=null;
+const clamp=(n,a=0,b=1)=>Math.min(b,Math.max(a,n)),ease=t=>1-Math.pow(1-clamp(t),3);
+const cubic=(p0,p1,p2,p3,t)=>{const u=1-t;return{x:u*u*u*p0[0]+3*u*u*t*p1[0]+3*u*t*t*p2[0]+t*t*t*p3[0],y:u*u*u*p0[1]+3*u*u*t*p1[1]+3*u*t*t*p2[1]+t*t*t*p3[1]}};
+function stroke(c,curve,amt,col,w){if(amt<=0)return;c.strokeStyle=col;c.lineWidth=w;c.lineCap='round';c.beginPath();for(let i=0;i<=Math.ceil(40*amt);i++){const p=curve(Math.min(amt,i/40));i?c.lineTo(p.x,p.y):c.moveTo(p.x,p.y)}c.stroke()}
+function leaf(c,x,y,ang,s,open,dark){if(open<=0)return;c.save();c.translate(x,y);c.rotate(ang);c.scale(open,open);const g=c.createLinearGradient(0,-s*.4,s,s*.4);g.addColorStop(0,dark?'#73a97a':'#50784d');g.addColorStop(.55,dark?'#9fc796':'#76a06c');g.addColorStop(1,dark?'#578b63':'#3f713f');c.beginPath();c.moveTo(0,0);c.bezierCurveTo(s*.28,-s*.56,s*.76,-s*.48,s,0);c.bezierCurveTo(s*.72,s*.43,s*.23,s*.52,0,0);c.fillStyle=g;c.fill();c.restore()}
+function bloom(c,x,y,r,open,dark,rot){if(open<=0)return;c.save();c.translate(x,y);c.rotate(rot);c.scale(.22+.78*open,.22+.78*open);c.globalAlpha=clamp(open*2);for(let l=0;l<2;l++){const n=l?5:6,rr=r*(l?.67:1);for(let i=0;i<n;i++){c.save();c.rotate(i*Math.PI*2/n+(l?.47:0));const tip=rr*(.8+.2*open),g=c.createLinearGradient(0,0,0,-tip);g.addColorStop(0,l?'#b94f6d':'#a94764');g.addColorStop(.62,l?'#e995ab':'#d9829a');g.addColorStop(1,dark?'#f7d2db':'#f4bbc9');c.fillStyle=g;c.beginPath();c.moveTo(0,rr*.2);c.bezierCurveTo(-rr*.62,-rr*.24,-rr*.49,-tip,0,-tip);c.bezierCurveTo(rr*.49,-tip,rr*.62,-rr*.24,0,rr*.2);c.fill();c.restore()}}c.fillStyle='#f5d7a2';c.beginPath();c.arc(0,0,r*.15,0,7);c.fill();c.restore()}
+function sprig(c,w,h,p,dark,small,mirror){c.save();if(mirror){c.translate(w,h);c.rotate(Math.PI)}
+ const stem=dark?'#8bb88c':'#648a5e',th=small?1.05:1.25,a=[-3,h*.91],b=[w*.16,h*.49],cc=[w*.31,h*.78],d=[w*.52,h*.87],e=[w*.7,h*.92],f=[w*.86,h*.58],g=[w,h*.69];
+ const shoot=t=>t<=.53?cubic(a,b,cc,d,t/.53):cubic(d,e,f,g,(t-.53)/.47),gr=ease(p/.62);stroke(c,shoot,gr,stem,th);
+ const lv=small?[[.17,-1.7,7],[.35,1.65,6],[.61,-1.1,7],[.81,.9,5]]:[[.12,-1.75,10],[.24,1.6,10],[.43,-1.18,13],[.61,1.45,10],[.72,-1.08,12],[.88,.68,8]];
+ for(const[t,an,s]of lv){if(gr<t)continue;const q=shoot(t);leaf(c,q.x,q.y,an,s,ease((p-t*.55-.12)/.26),dark)}
+ const fl=small?[{t:.3,x:w*.24,y:h*.24,r:6,d:.23},{t:.78,x:w*.77,y:h*.4,r:3.7,d:.53}]:[{t:.19,x:w*.18,y:h*.25,r:9.3,d:.24},{t:.48,x:w*.51,y:h*.31,r:6.6,d:.42},{t:.87,x:w*.9,y:h*.4,r:4.3,d:.6}];
+ fl.forEach((o,i)=>{if(gr<o.t)return;const q=shoot(o.t),sp=ease((p-o.d)/.23),cv=t=>cubic([q.x,q.y],[q.x+(o.x-q.x)*.25,q.y-h*.21],[o.x-2,o.y+h*.21],[o.x,o.y],t);stroke(c,cv,sp,dark?'#70a275':'#75986d',th*.77);if(sp>.43){const m=cv(.43);leaf(c,m.x,m.y,-.45,small?4.7:6.8,ease((sp-.43)*2),dark)}bloom(c,o.x,o.y,o.r,ease((p-o.d-.15)/.24),dark,i*.32+(mirror?.65:.08))});
+ c.restore()}
+function draw(cv,p){const r=cv.getBoundingClientRect(),w=r.width,h=r.height;if(w<1||h<1)return;const dpr=Math.min(devicePixelRatio||1,2),W=Math.round(w*dpr),H=Math.round(h*dpr);if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}const c=cv.getContext('2d');c.setTransform(W/w,0,0,H/h,0,0);c.clearRect(0,0,w,h);
+ const bt=cv.parentElement,dark=bt.classList.contains('primary'),compact=w<165||!bt.classList.contains('primary');
+ if(compact){const sw=Math.min(w*.48,52);sprig(c,sw,h,p,dark,true,false);c.save();c.translate(w-sw,0);sprig(c,sw,h,p,dark,true,true);c.restore()}
+ else{const sw=Math.min(156,w*.36);sprig(c,sw,h,p,dark,w<245,false);c.save();c.translate(w-sw,0);sprig(c,sw,h,Math.max(0,p-.06)*1.06,dark,w<245,true);c.restore()}}
+function initVines(){cancelAnimationFrame(anim);ro?.disconnect();const items=[...app.querySelectorAll('.vines')];let p=reduced.matches?1:0;const t0=performance.now();const paint=()=>items.forEach(cv=>draw(cv,p));ro=new ResizeObserver(paint);items.forEach(cv=>ro.observe(cv));const tick=n=>{p=reduced.matches?1:Math.min(1,(n-t0)/1350);paint();if(p<1)anim=requestAnimationFrame(tick)};p===1?paint():anim=requestAnimationFrame(tick)}
+
+const save=()=>{};
+const start=d=>{S=Object.assign(blank(),d&&d.step?d:{});render()};
+window.claude?.hot?.snapshot(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
